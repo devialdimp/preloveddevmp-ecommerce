@@ -1,49 +1,46 @@
-<!-- DEVMP SOLUTIONS -->
-# PrelovedDEVMP E-Commerce
+# PrelovedDevMP E-Commerce
 
-Aplikasi e-commerce berbasis web yang dikembangkan menggunakan Laravel untuk mendukung aktivitas jual beli produk preloved. Aplikasi ini menyediakan antarmuka pelanggan untuk berbelanja serta sistem administrasi untuk mengelola kebutuhan operasional toko.
+PrelovedDevMP E-Commerce adalah aplikasi jual beli produk preloved berbasis website yang dibangun menggunakan Laravel 10. Aplikasi ini menyediakan fitur untuk pelanggan dalam menjelajahi dan membeli produk, serta panel administrasi untuk mengelola operasional toko.
 
 ## Fitur Utama
 
 ### Customer
 - Registrasi dan login pelanggan.
 - Melihat halaman beranda.
-- Menjelajahi katalog produk.
+- Melihat katalog produk.
 - Melihat detail produk.
-- Menambahkan produk ke keranjang.
+- Menambahkan produk ke keranjang belanja.
 - Mengelola keranjang belanja.
 - Melakukan checkout.
 - Mengelola pesanan.
 
 ### Administrator
-- Login administrator.
 - Dashboard administrasi.
 - Manajemen stok barang.
 - Manajemen kategori produk.
 - Manajemen satuan barang.
+- Pengelolaan data melalui panel administrasi.
 
-## Tech Stack
+## Teknologi
 
 - **Framework:** Laravel 10
 - **Backend:** PHP
 - **Database:** MySQL
-- **Frontend:** HTML, CSS, JavaScript
-- **Build Tool:** Vite
-- **Dependency Manager:** Composer & NPM
+- **Template Admin:** AdminLTE
+- **Frontend:** Blade Template, HTML, CSS, JavaScript
+- **CSS Framework:** Bootstrap
+- **Dependency Manager:** Composer
 
-## Persyaratan Sistem
+## Persyaratan
 
-Pastikan perangkat sudah memiliki:
+Pastikan perangkat telah memiliki:
 
 - PHP >= 8.1
 - Composer
 - MySQL
-- Node.js dan NPM
-- Git
+- Web Browser
 
 ## Instalasi
-
-Ikuti langkah berikut untuk menjalankan project di lingkungan lokal.
 
 ### 1. Clone Repository
 
@@ -59,24 +56,24 @@ cd preloveddevmp-ecommerce
 
 ### 2. Install Dependencies
 
-Install dependency Laravel menggunakan Composer:
+Jalankan perintah berikut untuk menginstal dependencies Laravel:
 
 ```bash
 composer install
-```
-
-Install dependency frontend:
-
-```bash
-npm install
 ```
 
 ### 3. Konfigurasi Environment
 
 Salin file `.env.example` menjadi `.env`:
 
+**Windows (PowerShell):**
+```powershell
+Copy-Item .env.example .env
+```
+
+**Linux / macOS:**
 ```bash
-copy .env.example .env
+cp .env.example .env
 ```
 
 Generate application key:
@@ -100,25 +97,17 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Sesuaikan nama database, username, dan password dengan konfigurasi MySQL masing-masing.
+Sesuaikan konfigurasi dengan database lokal masing-masing.
 
 ### 5. Migrasi Database
 
-Jalankan perintah berikut untuk membuat tabel database:
+Jalankan perintah:
 
 ```bash
 php artisan migrate
 ```
 
-### 6. Build Frontend
-
-Jalankan perintah berikut untuk membangun asset frontend:
-
-```bash
-npm run build
-```
-
-### 7. Jalankan Project
+### 6. Jalankan Aplikasi
 
 Jalankan server Laravel:
 
@@ -132,33 +121,22 @@ Buka aplikasi melalui browser:
 http://127.0.0.1:8000
 ```
 
-## Menjalankan Mode Development
-
-Jika ingin menjalankan frontend dalam mode development, gunakan:
-
-```bash
-npm run dev
-```
-
-Kemudian jalankan server Laravel pada terminal terpisah:
-
-```bash
-php artisan serve
-```
-
 ## Catatan
 
-- Pastikan konfigurasi database sudah benar sebelum menjalankan migrasi.
-- File `.env` tidak disertakan dalam repository dan harus dibuat secara mandiri.
-- Pastikan seluruh dependencies sudah terinstal sebelum menjalankan aplikasi.
+- Pastikan Composer dan MySQL sudah terpasang.
+- Pastikan konfigurasi database pada `.env` sudah sesuai.
+- Asset AdminLTE menggunakan file yang tersedia pada direktori publik project.
+- Tidak memerlukan proses kompilasi frontend menggunakan Vite untuk menjalankan aplikasi.
 
 ## Developer
 
 **DEVMP Solutions**
 
-Developed by DEVMP Solutions or Devialdi Maisa Putra.
+Developed by Devialdi Maisa Putra.
 
 GitHub: [@devialdimp](https://github.com/devialdimp)
+
+Repository: [PrelovedDevMP E-Commerce](https://github.com/devialdimp/preloveddevmp-ecommerce)
 
 ---
 
